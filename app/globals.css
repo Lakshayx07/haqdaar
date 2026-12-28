@@ -339,6 +339,10 @@ input[type="number"]::-webkit-inner-spin-button {
 }
 
 /* One visible focus treatment everywhere, legible on both themes. */
+/* Start transparent, so colour transitions don't flash the outline on focus. */
+:where(a, button, input, select, [tabindex]) {
+  outline-color: transparent;
+}
 :where(a, button, input, select, [tabindex]):focus-visible {
   /* Keep a native outline available when forced-colors suppresses box shadows. */
   outline: 3px solid transparent;
